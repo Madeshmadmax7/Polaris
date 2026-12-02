@@ -11,3 +11,7 @@
 	path = mobile
 	url = https://github.com/Madeshmadmax7/polaris-mobile.git
 	branch = local
+[submodule "desktop_tracker"]
+	path = desktop_tracker
+	url = https://github.com/Madeshmadmax7/polaris-desktop.git
+	branch = local
