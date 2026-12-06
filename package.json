@@ -1,0 +1,26 @@
+{
+  "name": "polaris-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root developer launcher scripts for Polaris (LifeOS)",
+  "scripts": {
+    "help": "python polaris.py help",
+    "setup": "python polaris.py setup",
+    "setup.api": "python polaris.py setup.api",
+    "setup.ui": "python polaris.py setup.ui",
+    "setup.mob": "python polaris.py setup.mob",
+    "setup.desk": "python polaris.py setup.desk",
+    "dev": "python polaris.py dev",
+    "dev.all": "python polaris.py dev.all",
+    "api.dev": "python polaris.py api.dev",
+    "ui.dev": "python polaris.py ui.dev",
+    "web.dev": "python polaris.py ui.dev",
+    "mob.dev": "python polaris.py mob.dev",
+    "desk.dev": "python polaris.py desk.dev",
+    "ext": "python polaris.py ext",
+    "doctor": "python polaris.py doctor",
+    "kill": "python polaris.py kill",
+    "stop": "python polaris.py kill",
+    "menu": "python polaris.py menu"
+  }
+}

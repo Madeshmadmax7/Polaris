@@ -335,64 +335,30 @@ Polaris/
 
 # Repository Setup
 
-<details>
-<summary><b>Frontend Setup</b></summary>
+### 1. Clone & Install
 
 ```bash
-cd frontend
-npm install
-npm run dev
+git clone --recursive https://github.com/Madeshmadmax7/Polaris.git
+cd Polaris
+make setup
 ```
 
-</details>
+> `make setup` initializes submodules, creates `.venv`, installs dependencies for `backend`, `frontend`, `mobile`, and `desktop_tracker` (Windows), and creates `.env` files from `.env.example`.
 
----
+### 2. Run Locally
 
-<details>
-<summary><b>Backend Setup</b></summary>
-
-```bash
-cd backend
-
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# Linux / Mac
-source venv/bin/activate
-
-pip install -r requirements.txt
-
-uvicorn main:app --reload
-```
-
-</details>
-
----
-
-<details>
-<summary><b>Chrome Extension Setup</b></summary>
-
-```bash
-# Open chrome://extensions/
-
-# Enable Developer Mode
-
-# Click "Load unpacked"
-
-# Select extension/ folder
-```
-
-</details>
-
----
-
-# Clone Repository
-
-```bash
-git clone https://github.com/Madeshmadmax7/Polaris.git
-```
+| Command | Description |
+| :--- | :--- |
+| `make setup` | Install all dependencies and initialize `.env` files |
+| `make dev` | Start Backend API (`:8000`) and Web Dashboard (`:5173`) |
+| `make dev.all` | Start Backend API, Web Dashboard, and Desktop Agent |
+| `make api.dev` | Start FastAPI Backend only |
+| `make ui.dev` | Start React Web Dashboard only |
+| `make mob.dev` | Start Expo Mobile Dev Server |
+| `make desk.dev` | Start Windows Desktop Tracker |
+| `make ext` | Show Chrome Extension load instructions (`extension/`) |
+| `make doctor` | Check Python, Node, `.env`, dependencies, and open ports |
+| `make kill` | Stop all running local Polaris processes |
 
 ---
 

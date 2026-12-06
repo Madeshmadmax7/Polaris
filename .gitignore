@@ -8,6 +8,7 @@ dist/
 build/
 .eggs/
 *.egg
+.venv/
 venv/
 env/
 .env
